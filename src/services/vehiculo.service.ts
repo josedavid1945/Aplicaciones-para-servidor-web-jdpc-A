@@ -27,4 +27,7 @@ export class VehiculoCRUD {
     this.vehiculos.splice(index, 1);
     return true;
   }
+  static throwError(){
+    console.log('Datos incorrectos, el objeto esta mal construido o le f')
+  }
 }
